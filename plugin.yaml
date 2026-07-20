@@ -3,3 +3,8 @@ version: 1.0.0
 description: "Cognee local knowledge-graph memory (embedded SQLite + LanceDB + Kuzu) with semantic recall."
 pip_dependencies:
   - cognee
+hooks:
+  - initialize
+  - system_prompt_block
+  - get_tool_schemas
+  - handle_tool_call
