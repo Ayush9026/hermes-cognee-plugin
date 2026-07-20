@@ -6,5 +6,8 @@ pip_dependencies:
 hooks:
   - initialize
   - system_prompt_block
+  - prefetch
+  - sync_turn
   - get_tool_schemas
   - handle_tool_call
+  - shutdown
